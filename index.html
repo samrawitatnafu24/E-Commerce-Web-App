@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>🛒 Modern E-Commerce Store</h1>
+        <div class="cart-icon">Cart Items: <span id="cart-count">0</span></div>
+    </header>
+
+    <main>
+        <!-- 1. Admin Section (Add New Product) -->
+        <section class="admin-section">
+            <h2>➕ Add New Product (Admin)</h2>
+            <form id="product-form">
+                <input type="text" id="p-title" placeholder="Product Title (e.g., Shoes)" required>
+                <input type="number" id="p-price" placeholder="Price in ETB" required>
+                <input type="text" id="p-image" placeholder="Image Link (URL)" required>
+                <button type="submit">Post Product</button>
+            </form>
+        </section>
+
+        <!-- 2. Product Catalog Section -->
+        <section class="products-section">
+            <h2>🛍️ Available Products</h2>
+            <div id="product-list" class="product-grid">
+                <!-- Products will be generated here by JavaScript -->
+            </div>
+        </section>
+
+        <!-- 3. Shopping Cart Section -->
+        <section class="cart-section">
+            <h2>🛒 Your Shopping Cart</h2>
+            <div id="cart-items">
+                <!-- Selected cart items will appear here -->
+            </div>
+            <h3>Total Price: <span id="cart-total">0</span> ETB</h3>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
